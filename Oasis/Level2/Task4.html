@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Authentication</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+    <div id="registerDiv" class="form-container">
+        <h2>Register</h2>
+        <input type="text" id="regUsername" placeholder="Enter Username">
+        <input type="password" id="regPassword" placeholder="Enter Password">
+        <button onclick="register()">Register</button>
+        <p>Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+
+    <div id="loginDiv" class="form-container hidden">
+        <h2>Login</h2>
+        <input type="text" id="loginUsername" placeholder="Enter Username">
+        <input type="password" id="loginPassword" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+        <p>Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+    </div>
+
+    <div id="securedPage" class="hidden">
+        <h2>Welcome to the Secured Page!</h2>
+        <p>You are successfully logged in ✅</p>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="script4.js"></script>
+</body>
+</html>
